@@ -3,8 +3,8 @@ export function estimateWeight(quantity: number) {
 }
 
 export function marketplaceCost(delivery: 'WB' | 'OZON', weight: number) {
-  if (delivery === 'OZON' || weight <= 500) return 249;
-  if (weight <= 1000) return 380;
-  if (weight <= 2000) return 480;
-  return 500;
+  if (delivery === 'OZON' || weight <= 500) return 349;
+  if (weight <= 1000) return 480;
+  if (weight <= 2000) return 580;
+  return 600;
 }
